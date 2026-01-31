@@ -1,0 +1,46 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# ===== Virtual Environment =====
+.venv/
+venv/
+env/
+
+# ===== VS Code =====
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
+
+# ===== Dataset / Large Files =====
+dataset_raw/
+datasets/
+data/
+images/
+labels/
+
+# ===== YOLO training outputs =====
+runs/
+weights/
+*.pt
+*.onnx
+
+# ===== Temporary / Partial files =====
+*.part
+*.tmp
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Config (if you ever add secrets) =====
+.env

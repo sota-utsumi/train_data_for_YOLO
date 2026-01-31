@@ -1,0 +1,10 @@
+{
+  "base_object": "daikon leaves",
+  "output_dir": "./dataset_raw",
+  "categories": [
+  {"name":"closeup", "template":"{obj} close-up photo",        "target":50},
+  {"name":"fullbody","template":"{obj} full body photo",       "target":50},
+  {"name":"outdoor", "template":"{obj} outdoor photo",         "target":50},
+  {"name":"multiple","template":"multiple {obj}s photo",       "target":50}
+  ]
+}
