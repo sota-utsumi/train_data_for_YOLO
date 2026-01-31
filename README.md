@@ -31,9 +31,15 @@ train_data_YOLO/
 │  └─ multiple/
 │     └─ images/
 └─ README.md
+```
+---
 
-## Disclaimer
-
-This tool is intended for personal, educational, and research use.
-Users are responsible for complying with the terms of service of data sources
-and for respecting copyright and usage rights of downloaded images.
+## 注意事項
+本ツールは **個人利用・研究・学習目的**での使用を想定しています。
+- **取得される画像の著作権は各配信元サイトに帰属**します。
+- 取得した画像を **公開・再配布・商用利用**する場合は、  
+  必ず各画像の権利および利用規約を確認してください。
+- 本ツールはデータ収集を補助するものであり、  
+  **画像の利用に関する責任は利用者自身が負うもの**とします。
+- 本ツールの利用によって生じたいかなる問題についても、  
+  作者は一切の責任を負いません。
